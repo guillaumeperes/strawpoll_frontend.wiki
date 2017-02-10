@@ -2,4 +2,4 @@ Pour interpréter les pages html/php hébergées dans un repository github il fa
 
 https://rawgit.com/[user]/[repository]/[branch]/[filename].[extension]
 
-https://rawgit.com/guillaumeperes/strawpoll/frontend/index.html
+https://rawgit.com/guillaumeperes/strawpoll_frontend/master/index.html
